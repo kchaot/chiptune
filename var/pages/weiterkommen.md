@@ -110,4 +110,5 @@ end
 Ein **AlgoRave** ist eine Party, auf der die Music auf genau die beschriebene Weise "Live aus Code" entsteht.
 Die Leute an den Rechnern schreiben ihre Muster, und die Texte erscheinen groß an den Wänden, damit alle mitlesen, tanzen und staunen können.
 
-Ein Abend, an dem alle ausprobieren dürfen, vom ersten Beat bis zum längeren Set. Wer mitmachen oder helfen will, meldet sich über den [Kontakt](/#kontakt).
+Ein Abend, an dem alle ausprobieren dürfen, vom ersten Beat bis zum längeren Set.
+Wer mitmachen oder helfen will, meldet sich über den [Kontakt](/#kontakt) oder schließt sich dem "Secret Floor" vom HWGT an: [algorave.hwgt.de](https://algorave.hwgt.de)
